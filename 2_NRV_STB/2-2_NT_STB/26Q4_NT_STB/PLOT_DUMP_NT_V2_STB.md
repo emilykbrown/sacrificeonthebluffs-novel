@@ -88,3 +88,13 @@ I do like the idea of Ingrid kind of being the next one they’re after and her 
 My thinking right now is Gavin, Laurel, and Ingrid’s mom are main players for this plot. I need more characters who are in the Underground Network.
 
 Ingrid’s mom is being targeted by the Underground Network due to her role and they want Ingrid and her friends and they recruit Gavin to help them. I might be on to something, but my brain is fucking fried.
+
+Three friend groups 
+Childhood group from back home- I kind of picture this as his own version of Jess, Ingrid, and, Jess. Although he is close with all of them in his own way. These are the friends he had when he was a child, lived in the place he still calls home, his parents were still alive, and life was good. I need to figure out what happened with them when he left home. Judging where I have him in this story and where I want him to go, I can’t have everything stay all perfect and happy in that area. It would be fake as hell and do nothing to help the story.
+I think a big part of his wound is that they all went onto college without him and he was left behind. They were all supposed together and enjoy there time and all be roommates. But shit hit the fan and he had to pull out of the school and enroll in a community college while all of his friends move forwards with their plans.
+While they all move on, he doesn’t blame them at all. They try to stay in contact, life gets busy and some of his friends are more understanding than the others and it might have gotten messy.
+
+Jess and found family
+
+Ableist cult bro bullshit
+parents
