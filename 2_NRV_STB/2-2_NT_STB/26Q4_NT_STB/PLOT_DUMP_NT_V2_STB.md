@@ -96,5 +96,13 @@ While they all move on, he doesn’t blame them at all. They try to stay in cont
 
 Jess and found family
 
-Ableist cult bro bullshit
 parents
+
+Maybe that is why he is so cranky about shit. Maybe that is one of the stuff that Jess has really supported him through because she knew how hard it is for him and how hard it is to move here.
+I don’t want to make him angry and bitter for a long ass time, especially not at Whitney. He loves her and is very protective of her. She takes care of him just as much as he take	s care of her, just in different ways.
+ 
+Jess and found family: Jess quickly meets two friends when she moves into town which is a huge relief for Gavin because she also lost her parents and was forced to leave the home she grew up in. Something that Gavin forgets as time goes on when he is in the bullshit cult.
+
+I may have an Opening Image idea. What if it’s a memory with her parents or something soft? I really don’t want to do the bullshit firrst day of school that writers always do. I just feel like that has been done about a million times before and I’m just board with it by now. Maybe a few weeks or a month into the school year. Homecoming might work out perfectly.
+
+Ableist cult bro bullshit
