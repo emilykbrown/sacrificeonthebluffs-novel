@@ -116,3 +116,11 @@ No, coming back the next day after getting some sleep. This idea might actually 
 Ableist cult bro bullshit- something happened to Gavin that I need to figure out and for some reason, he feels uncomfortable talking to Jess about this. The thing about is that I want to make the reason Gavin decides not to talk to Jess about it a legit reason and him needed a shoulder to cry on and a listening ear that he has no responsible ties to completely legit. It’s just the way he goes about it is complete bullshit. Well, I don’t even want to say that because I know he loves his sister and their little found family, but the poor guy needs some friends and someone to talk to outside of the 16, 17-year-old he is emotionally responsible for. So, not only does he find his own group of friends which is good for him. But he also finds some other siblings of disabled kids who is also going through some stuff and they sort of trauma bond over this shit.
 
 I don’t think they introduce him to the Underground Network yet until they have gotten to know and trust him and vica versa. It will be interesting to figure out what makes the guys trust Gavin because of his love and loyality to his sister and her friends. I think they might use his kindness against him, but I also want to make sure he has angency. He made his own his own choices and he has no one to blame but him own damn self.
+
+I also think that this group would’ve been positive for Gavin if it wasn’t such a fucking cult. I keep calling it a cult because that is kind of what it is, but I know that. I have to look into the BITE model to find out if it passes or not.
+
+Okay so
+Opening Image: The gang coming home from the homecoming game. While it was a fun night, all of them is stuck in this fuck ass hometown for another two years. Despite the town claiming that they’re 
+
+Okay, novel writing. something about my current project just isn't working for me and I don't know which project I'd rather be working on and I don't want to abanon yet another novel project. I've been working on this one because it seemed like the next project I should be working on after my Snowy Cabin draft. well, it was the project I was working on before focusing on Snowy Cabin. Something different. I might look at some other ideas.   
+
